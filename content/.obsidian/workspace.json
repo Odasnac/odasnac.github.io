@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "en/posts/brain-upgrade.md",
+                "file": "en/posts/learning-by-authoring.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "brain-upgrade"
+              "title": "learning-by-authoring"
             }
           }
         ]
@@ -179,6 +179,7 @@
   "active": "4a8c364854c0eeed",
   "lastOpenFiles": [
     "en/posts/brain-upgrade.md",
+    "en/posts/learning-by-authoring.md",
     "en/posts/finish.md",
     "en/posts/fuck-whining-post.md",
     "en/insights/index.md",
@@ -204,7 +205,6 @@
     "en/posts/serenity-prayer.md",
     "es/posts/workaholic-reformado.es.md",
     "en/posts/The Grand Prix of Gumption.md",
-    "en/posts/months2weeks.md",
     "en/insights",
     "en/quiet",
     "en/on-writing",
