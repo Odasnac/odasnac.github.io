@@ -48,3 +48,6 @@ You just need something you genuinely want to understand.
 Discover _Learning by Authoring_ at [Knowelia](https://knowelia.com/).
 Find how to Author a short book at [WAB](https://wab.wababai.com/).
 
+![Learning by Authoring](/bookcovers/lba-cover.jpg)
+
+[Amazon](https://www.amazon.com/dp/B0HV2T7TRF)
