@@ -7,7 +7,7 @@ tags:
   - Learning
   - Attention
 cover:
-  image: img/lba1.png
+  image: img/lba1.jpg
   alt: ‘Cover image’
 ---
 
